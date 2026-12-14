@@ -1,7 +1,7 @@
 {
   "_run": {
-    "failures": 1,
-    "finished_at": "2026-12-14T16:50:33+09:00"
+    "failures": 0,
+    "finished_at": "2026-12-14T17:17:59+09:00"
   },
   "busstops_andong": {
     "base_period": "202612",
@@ -168,14 +168,14 @@
     "base_period": "202611",
     "cycle": "월 1회",
     "file": "population/andong_202611.parquet",
-    "last_checked": "2026-12-14T16:50:33+09:00",
+    "last_checked": "2026-12-14T17:17:59+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "message": "변경 없음 (202611 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "주민등록 성·연령별 인구 (경상북도 안동시)",
     "region": "andong",
     "rows": 24,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "population_seongnam": {
     "base_period": "202611",
