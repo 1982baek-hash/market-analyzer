@@ -1,7 +1,7 @@
 {
   "_run": {
-    "failures": 15,
-    "finished_at": "2026-12-21T06:34:28+09:00"
+    "failures": 0,
+    "finished_at": "2026-12-22T10:01:04+09:00"
   },
   "busstops_andong": {
     "base_period": "202612",
@@ -63,145 +63,145 @@
     "status": "SUCCESS"
   },
   "license_general_restaurants_andong": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/general_restaurants_andong.parquet",
     "group_codes": [
       "5070000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/general_restaurants/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=5070000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffebd0>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)')",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 18건 반영 · 누적 8,068건 (영업 중 2,625건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 일반음식점 (경상북도 안동시)",
     "region": "andong",
-    "rows": 8065,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "rows": 8068,
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "license_general_restaurants_seongnam": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/general_restaurants_seongnam.parquet",
     "group_codes": [
       "3780000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/general_restaurants/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3780000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffea50>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)')",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 80건 반영 · 누적 30,815건 (영업 중 8,960건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 일반음식점 (경기도 성남시)",
     "region": "seongnam",
-    "rows": 30805,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "rows": 30815,
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "license_general_restaurants_yecheon": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/general_restaurants_yecheon.parquet",
     "group_codes": [
       "5230000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/general_restaurants/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=5230000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffffe0>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)')",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 16건 반영 · 누적 2,404건 (영업 중 739건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 일반음식점 (경상북도 예천군)",
     "region": "yecheon",
-    "rows": 2402,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "rows": 2404,
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "license_rest_cafes_andong": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/rest_cafes_andong.parquet",
     "group_codes": [
       "5070000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/rest_cafes/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=5070000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c87012e10>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)'))",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 6건 반영 · 누적 2,373건 (영업 중 711건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 휴게음식점 (경상북도 안동시)",
     "region": "andong",
-    "rows": 2371,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "rows": 2373,
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "license_rest_cafes_seongnam": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/rest_cafes_seongnam.parquet",
     "group_codes": [
       "3780000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/rest_cafes/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=3780000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c8d40ba10>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)'))",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 50건 반영 · 누적 11,013건 (영업 중 2,904건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 휴게음식점 (경기도 성남시)",
     "region": "seongnam",
-    "rows": 11005,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "rows": 11013,
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "license_rest_cafes_yecheon": {
-    "base_period": "20261214",
+    "base_period": "20261222",
     "cycle": "매주 변경분 반영",
     "file": "licenses/rest_cafes_yecheon.parquet",
     "group_codes": [
       "5230000"
     ],
-    "last_checked": "2026-12-21T06:34:28+09:00",
-    "last_updated": "2026-12-14T16:50:33+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/rest_cafes/info?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=20261211000000&cond%5BOPN_ATMY_GRP_CD%3A%3AEQ%5D=5230000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c87012cc0>, 'Connection to apis.data.go.kr timed out. (connect timeout=120)'))",
+    "last_checked": "2026-12-22T10:01:04+09:00",
+    "last_updated": "2026-12-22T10:01:04+09:00",
+    "message": "변경분 4건 반영 · 누적 578건 (영업 중 183건)",
     "method": "API 자동 (GitHub Actions)",
     "name": "인허가 휴게음식점 (경상북도 예천군)",
     "region": "yecheon",
     "rows": 578,
-    "status": "FAIL",
-    "synced_through": "2026-12-14T16:50:33+09:00"
+    "status": "SUCCESS",
+    "synced_through": "2026-12-22T10:01:04+09:00"
   },
   "population_andong": {
     "base_period": "202611",
     "cycle": "월 1회",
     "file": "population/andong_202611.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/admmSexdAgePpltn/selectAdmmSexdAgePpltn?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&admmCd=4717000000&srchFrYm=202609&srchToYm=202611&lv=3&regSeCd=1&type=JSON&numOfRows=100&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffff20>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (202611 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "주민등록 성·연령별 인구 (경상북도 안동시)",
     "region": "andong",
     "rows": 24,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "population_seongnam": {
     "base_period": "202611",
     "cycle": "월 1회",
     "file": "population/seongnam_202611.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/admmSexdAgePpltn/selectAdmmSexdAgePpltn?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&admmCd=4113100000&srchFrYm=202609&srchToYm=202611&lv=3&regSeCd=1&type=JSON&numOfRows=100&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c87010e00>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (202611 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "주민등록 성·연령별 인구 (경기도 성남시)",
     "region": "seongnam",
     "rows": 50,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "population_yecheon": {
     "base_period": "202611",
     "cycle": "월 1회",
     "file": "population/yecheon_202611.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/admmSexdAgePpltn/selectAdmmSexdAgePpltn?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&admmCd=4790000000&srchFrYm=202609&srchToYm=202611&lv=3&regSeCd=1&type=JSON&numOfRows=100&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c87011070>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (202611 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "주민등록 성·연령별 인구 (경상북도 예천군)",
     "region": "yecheon",
     "rows": 12,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "schools_andong": {
     "base_period": "20261001",
@@ -249,81 +249,81 @@
     "base_period": "2024",
     "cycle": "연 1회",
     "file": "sgis/andong_2024.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-11-12T18:25:51+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='sgisapi.mods.go.kr', port=443): Max retries exceeded with url: /OpenAPI3/auth/authentication.json?consumer_key=06663fb5c9cd4502a6e7&consumer_secret=d2371b6499df443aa620 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sgisapi.mods.go.kr', port=443) at 0x7f3c86ffe2d0>, 'Connection to sgisapi.mods.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (2024년 자료 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "SGIS 사업체·종사자·가구 (경상북도 안동시)",
     "region": "andong",
     "rows": 24,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "sgis_seongnam": {
     "base_period": "2024",
     "cycle": "연 1회",
     "file": "sgis/seongnam_2024.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-11-12T18:25:51+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='sgisapi.mods.go.kr', port=443): Max retries exceeded with url: /OpenAPI3/auth/authentication.json?consumer_key=06663fb5c9cd4502a6e7&consumer_secret=d2371b6499df443aa620 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sgisapi.mods.go.kr', port=443) at 0x7f3c874f7e60>, 'Connection to sgisapi.mods.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (2024년 자료 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "SGIS 사업체·종사자·가구 (경기도 성남시)",
     "region": "seongnam",
     "rows": 50,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "sgis_yecheon": {
     "base_period": "2024",
     "cycle": "연 1회",
     "file": "sgis/yecheon_2024.parquet",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-11-12T18:25:51+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='sgisapi.mods.go.kr', port=443): Max retries exceeded with url: /OpenAPI3/auth/authentication.json?consumer_key=06663fb5c9cd4502a6e7&consumer_secret=d2371b6499df443aa620 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sgisapi.mods.go.kr', port=443) at 0x7f3c87012420>, 'Connection to sgisapi.mods.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (2024년 자료 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "SGIS 사업체·종사자·가구 (경상북도 예천군)",
     "region": "yecheon",
     "rows": 12,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "stores_andong": {
     "base_period": "202612",
     "cycle": "분기 갱신 · 매주 확인",
     "file": "stores/andong_202612.parquet",
     "fingerprint": "bb1cdf03523f28c25ac420efc06689cc20850409",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553077/api/open/sdsc2/storeListInDong?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&divId=signguCd&key=47170&numOfRows=1000&pageNo=1&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffec00>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (이전 스냅샷 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "소상공인 상가(상권)정보 (경상북도 안동시)",
     "region": "andong",
     "rows": 9436,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "stores_seongnam": {
     "base_period": "202612",
     "cycle": "분기 갱신 · 매주 확인",
     "file": "stores/seongnam_202612.parquet",
     "fingerprint": "c3d4c4c3a9c9cba42e8d5766b6d4013be06a3b7e",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553077/api/open/sdsc2/storeListInDong?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&divId=signguCd&key=41131&numOfRows=1000&pageNo=1&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c86ffeb40>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (이전 스냅샷 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "소상공인 상가(상권)정보 (경기도 성남시)",
     "region": "seongnam",
     "rows": 45792,
-    "status": "FAIL"
+    "status": "SUCCESS"
   },
   "stores_yecheon": {
     "base_period": "202612",
     "cycle": "분기 갱신 · 매주 확인",
     "file": "stores/yecheon_202612.parquet",
     "fingerprint": "c8fb492dfc3933ff5127a71d590c60c861238444",
-    "last_checked": "2026-12-21T06:34:28+09:00",
+    "last_checked": "2026-12-22T10:01:04+09:00",
     "last_updated": "2026-12-07T09:12:14+09:00",
-    "message": "네트워크 오류: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553077/api/open/sdsc2/storeListInDong?serviceKey=f17f61757da70c867bd1717beca5be9be15851ec5d5885fcc70a85d27ed62d5f&divId=signguCd&key=47900&numOfRows=1000&pageNo=1&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f3c8d400410>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+    "message": "변경 없음 (이전 스냅샷 유지)",
     "method": "API 자동 (GitHub Actions)",
     "name": "소상공인 상가(상권)정보 (경상북도 예천군)",
     "region": "yecheon",
     "rows": 2355,
-    "status": "FAIL"
+    "status": "SUCCESS"
   }
 }
